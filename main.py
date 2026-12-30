@@ -3,5 +3,5 @@ from audio.transcription import transcribe
 from brain.llama import call_llama
 
 record_audio()
-transcribe()
-call_llama()
+text = transcribe()
+call_llama(text)

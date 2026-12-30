@@ -12,7 +12,8 @@ def transcribe():
     if result.returncode == 0:
         print("Whisper Output : ")
         transcribed = result.stdout
-        print(transcribed)
+        print(result.stdout)
+        return transcribed
     else:
         print("Error : ")
-        print(result.stderr)
+        return result.stderr
