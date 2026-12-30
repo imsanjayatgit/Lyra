@@ -1,0 +1,45 @@
+local-voice-assistant/
+│
+├── main.py                 # Application entry point
+├── config.py               # Model paths and settings
+│
+├── audio/
+│   ├── microphone.py       # Local audio capture
+│   ├── wake_word.py        # Wake-word detection
+│   ├── vad.py              # Speech start/stop detection
+│   └── speech_to_text.py   # Offline transcription
+│
+├── brain/
+│   ├── llm.py              # Local model interface
+│   ├── intent.py           # Intent classification
+│   ├── planner.py          # Multi-step planning
+│   └── memory.py           # User-approved preferences
+│
+├── computer/
+│   ├── apps.py             # Launch applications
+│   ├── keyboard.py         # Hotkeys and text input
+│   ├── windows.py          # Window switching
+│   ├── accessibility.py    # Windows UI Automation
+│   ├── vision.py           # Screenshot interpretation
+│   └── files.py            # Local file operations
+│
+├── safety/
+│   ├── permissions.py      # Action allowlist
+│   ├── confirmations.py    # Risk-based confirmation
+│   └── cancellation.py     # Stop and cancel handling
+│
+├── audio_output/
+│   └── text_to_speech.py   # Local speech synthesis
+│
+├── models/
+│   ├── stt/                # Speech models
+│   ├── llm/                # Local language models
+│   └── tts/                # Voice models
+│
+├── tests/
+│   ├── test_commands.py
+│   ├── test_files.py
+│   └── test_safety.py
+│
+└── logs/
+    └── local_events.log
