@@ -18,6 +18,6 @@ def record_audio(duration = 10,sample_rate = 16000):
     
     sd.wait()
     print("Recording Completed!")
-    filepath = "C:/Users/imusa/Lyra/recordings/raw_recording.wav"
+    filepath = "C:/Users/imusa/Lyra/recordings/recording.wav"
     
     wave.write(filepath,sample_rate,audio)

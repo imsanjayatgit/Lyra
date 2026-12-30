@@ -1,5 +1,4 @@
 import subprocess
-from audio.recorder import record_audio
 
 def transcribe():
     result = subprocess.run([
@@ -12,7 +11,8 @@ def transcribe():
 
     if result.returncode == 0:
         print("Whisper Output : ")
-        print(result.stdout)
+        transcribed = result.stdout
+        print(transcribed)
     else:
         print("Error : ")
         print(result.stderr)
